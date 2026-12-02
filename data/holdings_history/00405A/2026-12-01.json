@@ -1,0 +1,242 @@
+{
+  "fund_id": "00405A",
+  "snapshot_date": "2026-12-01",
+  "source": "etfinfo.tw",
+  "source_authority": "aggregator",
+  "holdings": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "weight_pct": 8.3808,
+      "shares": 769000
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "weight_pct": 6.9596,
+      "shares": 350000
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "weight_pct": 5.8011,
+      "shares": 665000
+    },
+    {
+      "code": "5274",
+      "name": "信驊",
+      "weight_pct": 5.5253,
+      "shares": 103300
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "weight_pct": 5.5173,
+      "shares": 243000
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "weight_pct": 5.3277,
+      "shares": 1127000
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "weight_pct": 4.9625,
+      "shares": 358000
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "weight_pct": 4.9176,
+      "shares": 1299000
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "weight_pct": 4.8031,
+      "shares": 609000
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "weight_pct": 4.2054,
+      "shares": 212000
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "weight_pct": 4.0572,
+      "shares": 160000
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "weight_pct": 3.8451,
+      "shares": 1030000
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "weight_pct": 3.2288,
+      "shares": 1183000
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "weight_pct": 2.1459,
+      "shares": 73000
+    },
+    {
+      "code": "8996",
+      "name": "高力",
+      "weight_pct": 2.1223,
+      "shares": 400000
+    },
+    {
+      "code": "2059",
+      "name": "川湖",
+      "weight_pct": 1.8749,
+      "shares": 50000
+    },
+    {
+      "code": "6415",
+      "name": "矽力*-KY",
+      "weight_pct": 1.7817,
+      "shares": 1050000
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "weight_pct": 1.5775,
+      "shares": 171000
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
+      "weight_pct": 1.2023,
+      "shares": 306000
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "weight_pct": 1.0311,
+      "shares": 51000
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "weight_pct": 0.7866,
+      "shares": 99139
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "weight_pct": 0.5928,
+      "shares": 148000
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "weight_pct": 0.5234,
+      "shares": 94000
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "weight_pct": 0.5234,
+      "shares": 150000
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "weight_pct": 0.1651,
+      "shares": 21000
+    },
+    {
+      "code": "5347",
+      "name": "世界",
+      "weight_pct": 0.1275,
+      "shares": 211000
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "weight_pct": 0.102,
+      "shares": 100000
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "weight_pct": 0.0407,
+      "shares": 42650
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "weight_pct": 0.0284,
+      "shares": 34000
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "weight_pct": 0.0227,
+      "shares": 1000
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "weight_pct": 0.0147,
+      "shares": 5000
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "weight_pct": 0.0126,
+      "shares": 28000
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "weight_pct": 0.012,
+      "shares": 2000
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "weight_pct": 0.0082,
+      "shares": 1000
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "weight_pct": 0.0063,
+      "shares": 5000
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "weight_pct": 0.0048,
+      "shares": 1000
+    },
+    {
+      "code": "8150",
+      "name": "南茂",
+      "weight_pct": 0.0037,
+      "shares": 10000
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "weight_pct": 0.0033,
+      "shares": 1000
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "weight_pct": 0.002,
+      "shares": 2000
+    }
+  ]
+}
