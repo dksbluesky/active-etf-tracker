@@ -1,701 +1,654 @@
 {
   "fund_id": "00401A",
-  "snapshot_date": "2026-12-11",
-  "previous_snapshot_date": "2026-12-10",
-  "fetched_at_utc": "2026-12-12T00:43:05Z",
+  "snapshot_date": "2026-12-14",
+  "previous_snapshot_date": "2026-12-11",
+  "fetched_at_utc": "2026-12-15T03:57:17Z",
   "holdings": [
     {
       "code": "2330",
       "name": "台積電",
-      "weight_pct": 18.9248,
+      "weight_pct": 19.5083,
       "shares": 388000
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "weight_pct": 5.2179,
+      "weight_pct": 5.2208,
       "shares": 61700
     },
     {
       "code": "3711",
       "name": "日月光投控",
-      "weight_pct": 3.4007,
+      "weight_pct": 3.5353,
       "shares": 286000
     },
     {
       "code": "1477",
       "name": "聚陽",
-      "weight_pct": 2.925,
+      "weight_pct": 2.9563,
       "shares": 450600
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "weight_pct": 2.6478,
+      "weight_pct": 2.6962,
       "shares": 2334000
     },
     {
       "code": "2603",
       "name": "長榮",
-      "weight_pct": 2.5877,
+      "weight_pct": 2.6154,
       "shares": 424000
     },
     {
       "code": "1476",
       "name": "儒鴻",
-      "weight_pct": 2.5241,
+      "weight_pct": 2.5479,
       "shares": 264000
     },
     {
       "code": "2891",
       "name": "中信金",
-      "weight_pct": 2.4717,
+      "weight_pct": 2.507,
       "shares": 1787000
     },
     {
       "code": "2379",
       "name": "瑞昱",
-      "weight_pct": 2.3873,
+      "weight_pct": 2.4654,
       "shares": 153000
     },
     {
       "code": "2884",
       "name": "玉山金",
-      "weight_pct": 2.2401,
+      "weight_pct": 2.2149,
       "shares": 2361000
     },
     {
       "code": "6285",
       "name": "啟碁",
-      "weight_pct": 2.042,
+      "weight_pct": 2.1316,
       "shares": 425000
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "weight_pct": 2.0299,
-      "shares": 1003000
     },
     {
       "code": "6669",
       "name": "緯穎",
-      "weight_pct": 2.0248,
+      "weight_pct": 2.0392,
       "shares": 59600
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "weight_pct": 2.0295,
+      "shares": 1003000
     },
     {
       "code": "5904",
       "name": "寶雅*",
-      "weight_pct": 1.9787,
+      "weight_pct": 1.8725,
       "shares": 1208000
-    },
-    {
-      "code": "5347",
-      "name": "世界",
-      "weight_pct": 1.7544,
-      "shares": 637000
     },
     {
       "code": "3443",
       "name": "創意",
-      "weight_pct": 1.7224,
+      "weight_pct": 1.7615,
       "shares": 12000
     },
     {
-      "code": "3231",
-      "name": "緯創",
-      "weight_pct": 1.7174,
-      "shares": 475000
+      "code": "5347",
+      "name": "世界",
+      "weight_pct": 1.7342,
+      "shares": 637000
     },
     {
       "code": "2382",
       "name": "廣達",
-      "weight_pct": 1.6879,
+      "weight_pct": 1.7289,
       "shares": 266000
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "weight_pct": 1.7067,
+      "shares": 475000
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "weight_pct": 1.6961,
+      "shares": 17117
     },
     {
       "code": "6223",
       "name": "旺矽",
-      "weight_pct": 1.6225,
+      "weight_pct": 1.6173,
       "shares": 16800
-    },
-    {
-      "code": "3491",
-      "name": "昇達科",
-      "weight_pct": 1.5383,
-      "shares": 44960
     },
     {
       "code": "2881",
       "name": "富邦金",
-      "weight_pct": 1.4924,
+      "weight_pct": 1.5339,
       "shares": 519000
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "weight_pct": 1.5217,
+      "shares": 44960
     },
     {
       "code": "3008",
       "name": "大立光",
-      "weight_pct": 1.4367,
+      "weight_pct": 1.4595,
       "shares": 15200
-    },
-    {
-      "code": "8464",
-      "name": "億豐",
-      "weight_pct": 1.4338,
-      "shares": 163000
     },
     {
       "code": "2059",
       "name": "川湖",
-      "weight_pct": 1.3686,
+      "weight_pct": 1.3727,
       "shares": 9600
+    },
+    {
+      "code": "8464",
+      "name": "億豐",
+      "weight_pct": 1.3672,
+      "shares": 163000
     },
     {
       "code": "2360",
       "name": "致茂",
-      "weight_pct": 1.3431,
+      "weight_pct": 1.3319,
       "shares": 54800
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "weight_pct": 1.3022,
-      "shares": 56190
     },
     {
       "code": "2890",
       "name": "永豐金",
-      "weight_pct": 1.2658,
+      "weight_pct": 1.3024,
       "shares": 1443000
     },
     {
-      "code": "2313",
-      "name": "華通",
-      "weight_pct": 1.2494,
-      "shares": 253000
+      "code": "2308",
+      "name": "台達電",
+      "weight_pct": 1.2954,
+      "shares": 56190
     },
     {
       "code": "2883",
       "name": "凱基金",
-      "weight_pct": 1.2222,
+      "weight_pct": 1.2221,
       "shares": 1786000
-    },
-    {
-      "code": "7828",
-      "name": "創新服務",
-      "weight_pct": 1.1424,
-      "shares": 39070
     },
     {
       "code": "5274",
       "name": "信驊",
-      "weight_pct": 1.1191,
+      "weight_pct": 1.1627,
       "shares": 4300
+    },
+    {
+      "code": "7828",
+      "name": "創新服務",
+      "weight_pct": 1.1547,
+      "shares": 39070
     },
     {
       "code": "3653",
       "name": "健策",
-      "weight_pct": 1.0652,
+      "weight_pct": 1.1462,
       "shares": 9300
     },
     {
-      "code": "6187",
-      "name": "萬潤",
-      "weight_pct": 1.0495,
-      "shares": 61000
+      "code": "2313",
+      "name": "華通",
+      "weight_pct": 1.1386,
+      "shares": 253000
     },
     {
       "code": "2357",
       "name": "華碩",
-      "weight_pct": 0.9828,
+      "weight_pct": 0.9827,
       "shares": 54000
     },
     {
       "code": "2412",
       "name": "中華電",
-      "weight_pct": 0.9486,
+      "weight_pct": 0.9616,
       "shares": 232000
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "weight_pct": 0.9136,
-      "shares": 10000
     },
     {
       "code": "2882",
       "name": "國泰金",
-      "weight_pct": 0.8269,
+      "weight_pct": 0.8393,
       "shares": 366000
     },
     {
       "code": "6147",
       "name": "頎邦",
-      "weight_pct": 0.8167,
+      "weight_pct": 0.8092,
       "shares": 265000
     },
     {
       "code": "2887",
       "name": "台新新光金",
-      "weight_pct": 0.7928,
+      "weight_pct": 0.7831,
       "shares": 1059000
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "weight_pct": 0.7899,
-      "shares": 105000
     },
     {
       "code": "2455",
       "name": "全新",
-      "weight_pct": 0.7849,
+      "weight_pct": 0.7827,
       "shares": 108000
     },
     {
       "code": "4904",
       "name": "遠傳",
-      "weight_pct": 0.744,
+      "weight_pct": 0.7663,
       "shares": 292000
     },
     {
       "code": "2383",
       "name": "台光電",
-      "weight_pct": 0.7231,
+      "weight_pct": 0.7451,
       "shares": 8300
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "weight_pct": 0.7378,
+      "shares": 105000
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "weight_pct": 0.6533,
+      "shares": 39000
     },
     {
       "code": "6515",
       "name": "穎崴",
-      "weight_pct": 0.5855,
+      "weight_pct": 0.5741,
       "shares": 7600
-    },
-    {
-      "code": "1303",
-      "name": "南亞",
-      "weight_pct": 0.5129,
-      "shares": 95000
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "weight_pct": 0.4699,
+      "weight_pct": 0.4818,
       "shares": 94000
     },
     {
-      "code": "7769",
-      "name": "鴻勁",
-      "weight_pct": 0.4204,
-      "shares": 6300
+      "code": "1303",
+      "name": "南亞",
+      "weight_pct": 0.4695,
+      "shares": 95000
     },
     {
       "code": "3037",
       "name": "欣興",
-      "weight_pct": 0.4045,
+      "weight_pct": 0.4095,
       "shares": 27600
     },
     {
-      "code": "2327",
-      "name": "國巨*",
-      "weight_pct": 0.3695,
-      "shares": 46000
+      "code": "2345",
+      "name": "智邦",
+      "weight_pct": 0.3865,
+      "shares": 9523
     },
     {
       "code": "1216",
       "name": "統一",
-      "weight_pct": 0.2816,
+      "weight_pct": 0.2849,
       "shares": 148000
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "weight_pct": 0.2702,
+      "shares": 34000
     },
     {
       "code": "2912",
       "name": "統一超",
-      "weight_pct": 0.237,
+      "weight_pct": 0.2408,
       "shares": 48000
     },
     {
       "code": "3034",
       "name": "聯詠",
-      "weight_pct": 0.1668,
+      "weight_pct": 0.1721,
       "shares": 16000
+    },
+    {
+      "code": "7769",
+      "name": "鴻勁",
+      "weight_pct": 0.1515,
+      "shares": 2300
     },
     {
       "code": "5871",
       "name": "中租-KY",
-      "weight_pct": 0.1121,
+      "weight_pct": 0.1146,
       "shares": 49920
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "weight_pct": 0.094,
-      "shares": 2523
     },
     {
       "code": "2885",
       "name": "元大金",
-      "weight_pct": 0.0145,
+      "weight_pct": 0.0143,
       "shares": 10040
     }
   ],
   "changes": {
-    "added": [
-      {
-        "code": "3661",
-        "name": "世芯-KY",
-        "weight_pct": 0.9136,
-        "shares": 10000
-      }
-    ],
+    "added": [],
     "removed": [],
     "changed": [
       {
-        "code": "2886",
-        "name": "兆豐金",
-        "weight_pct": 2.6478,
-        "shares": 2334000,
-        "prev_weight_pct": 2.0676,
-        "delta_pct": 0.58
-      },
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "weight_pct": 2.042,
-        "shares": 425000,
-        "prev_weight_pct": 1.6311,
-        "delta_pct": 0.41
-      },
-      {
-        "code": "2603",
-        "name": "長榮",
-        "weight_pct": 2.5877,
-        "shares": 424000,
-        "prev_weight_pct": 2.2908,
-        "delta_pct": 0.3
-      },
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "weight_pct": 5.2179,
-        "shares": 61700,
-        "prev_weight_pct": 5.4684,
-        "delta_pct": -0.25
+        "code": "3661",
+        "name": "世芯-KY",
+        "weight_pct": 1.6961,
+        "shares": 17117,
+        "prev_weight_pct": 0.9136,
+        "delta_pct": 0.78
       },
       {
         "code": "2330",
         "name": "台積電",
-        "weight_pct": 18.9248,
+        "weight_pct": 19.5083,
         "shares": 388000,
-        "prev_weight_pct": 19.1197,
-        "delta_pct": -0.19
-      },
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "weight_pct": 3.4007,
-        "shares": 286000,
-        "prev_weight_pct": 3.5801,
-        "delta_pct": -0.18
-      },
-      {
-        "code": "1476",
-        "name": "儒鴻",
-        "weight_pct": 2.5241,
-        "shares": 264000,
-        "prev_weight_pct": 2.3984,
-        "delta_pct": 0.13
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "weight_pct": 1.7224,
-        "shares": 12000,
-        "prev_weight_pct": 1.8412,
-        "delta_pct": -0.12
-      },
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "weight_pct": 1.6225,
-        "shares": 16800,
-        "prev_weight_pct": 1.7342,
-        "delta_pct": -0.11
-      },
-      {
-        "code": "2379",
-        "name": "瑞昱",
-        "weight_pct": 2.3873,
-        "shares": 153000,
-        "prev_weight_pct": 2.4798,
-        "delta_pct": -0.09
-      },
-      {
-        "code": "3491",
-        "name": "昇達科",
-        "weight_pct": 1.5383,
-        "shares": 44960,
-        "prev_weight_pct": 1.6328,
-        "delta_pct": -0.09
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "weight_pct": 1.3686,
-        "shares": 9600,
-        "prev_weight_pct": 1.4629,
-        "delta_pct": -0.09
-      },
-      {
-        "code": "2360",
-        "name": "致茂",
-        "weight_pct": 1.3431,
-        "shares": 54800,
-        "prev_weight_pct": 1.4334,
-        "delta_pct": -0.09
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "weight_pct": 1.2494,
-        "shares": 253000,
-        "prev_weight_pct": 1.3353,
-        "delta_pct": -0.09
-      },
-      {
-        "code": "3008",
-        "name": "大立光",
-        "weight_pct": 1.4367,
-        "shares": 15200,
-        "prev_weight_pct": 1.5176,
-        "delta_pct": -0.08
-      },
-      {
-        "code": "7828",
-        "name": "創新服務",
-        "weight_pct": 1.1424,
-        "shares": 39070,
-        "prev_weight_pct": 1.2181,
-        "delta_pct": -0.08
-      },
-      {
-        "code": "5274",
-        "name": "信驊",
-        "weight_pct": 1.1191,
-        "shares": 4300,
-        "prev_weight_pct": 1.1965,
-        "delta_pct": -0.08
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "weight_pct": 1.3022,
-        "shares": 56190,
-        "prev_weight_pct": 1.3713,
-        "delta_pct": -0.07
+        "prev_weight_pct": 18.9248,
+        "delta_pct": 0.58
       },
       {
         "code": "6187",
         "name": "萬潤",
-        "weight_pct": 1.0495,
-        "shares": 61000,
-        "prev_weight_pct": 1.1212,
+        "weight_pct": 0.6533,
+        "shares": 39000,
+        "prev_weight_pct": 1.0495,
+        "delta_pct": -0.4
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "weight_pct": 0.3865,
+        "shares": 9523,
+        "prev_weight_pct": 0.094,
+        "delta_pct": 0.29
+      },
+      {
+        "code": "7769",
+        "name": "鴻勁",
+        "weight_pct": 0.1515,
+        "shares": 2300,
+        "prev_weight_pct": 0.4204,
+        "delta_pct": -0.27
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "weight_pct": 3.5353,
+        "shares": 286000,
+        "prev_weight_pct": 3.4007,
+        "delta_pct": 0.13
+      },
+      {
+        "code": "5904",
+        "name": "寶雅*",
+        "weight_pct": 1.8725,
+        "shares": 1208000,
+        "prev_weight_pct": 1.9787,
+        "delta_pct": -0.11
+      },
+      {
+        "code": "2313",
+        "name": "華通",
+        "weight_pct": 1.1386,
+        "shares": 253000,
+        "prev_weight_pct": 1.2494,
+        "delta_pct": -0.11
+      },
+      {
+        "code": "2327",
+        "name": "國巨*",
+        "weight_pct": 0.2702,
+        "shares": 34000,
+        "prev_weight_pct": 0.3695,
+        "delta_pct": -0.1
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "weight_pct": 2.1316,
+        "shares": 425000,
+        "prev_weight_pct": 2.042,
+        "delta_pct": 0.09
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "weight_pct": 2.4654,
+        "shares": 153000,
+        "prev_weight_pct": 2.3873,
+        "delta_pct": 0.08
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "weight_pct": 1.1462,
+        "shares": 9300,
+        "prev_weight_pct": 1.0652,
+        "delta_pct": 0.08
+      },
+      {
+        "code": "8464",
+        "name": "億豐",
+        "weight_pct": 1.3672,
+        "shares": 163000,
+        "prev_weight_pct": 1.4338,
         "delta_pct": -0.07
       },
       {
-        "code": "1477",
-        "name": "聚陽",
-        "weight_pct": 2.925,
-        "shares": 450600,
-        "prev_weight_pct": 2.8624,
-        "delta_pct": 0.06
-      },
-      {
-        "code": "2884",
-        "name": "玉山金",
-        "weight_pct": 2.2401,
-        "shares": 2361000,
-        "prev_weight_pct": 2.189,
+        "code": "2886",
+        "name": "兆豐金",
+        "weight_pct": 2.6962,
+        "shares": 2334000,
+        "prev_weight_pct": 2.6478,
         "delta_pct": 0.05
-      },
-      {
-        "code": "6147",
-        "name": "頎邦",
-        "weight_pct": 0.8167,
-        "shares": 265000,
-        "prev_weight_pct": 0.8664,
-        "delta_pct": -0.05
       },
       {
         "code": "4958",
         "name": "臻鼎-KY",
-        "weight_pct": 0.7899,
+        "weight_pct": 0.7378,
         "shares": 105000,
-        "prev_weight_pct": 0.8436,
-        "delta_pct": -0.05
-      },
-      {
-        "code": "2455",
-        "name": "全新",
-        "weight_pct": 0.7849,
-        "shares": 108000,
-        "prev_weight_pct": 0.8374,
-        "delta_pct": -0.05
-      },
-      {
-        "code": "2383",
-        "name": "台光電",
-        "weight_pct": 0.7231,
-        "shares": 8300,
-        "prev_weight_pct": 0.7695,
+        "prev_weight_pct": 0.7899,
         "delta_pct": -0.05
       },
       {
         "code": "2891",
         "name": "中信金",
-        "weight_pct": 2.4717,
+        "weight_pct": 2.507,
         "shares": 1787000,
-        "prev_weight_pct": 2.5166,
-        "delta_pct": -0.04
+        "prev_weight_pct": 2.4717,
+        "delta_pct": 0.04
       },
       {
-        "code": "6669",
-        "name": "緯穎",
-        "weight_pct": 2.0248,
-        "shares": 59600,
-        "prev_weight_pct": 2.06,
-        "delta_pct": -0.04
+        "code": "3443",
+        "name": "創意",
+        "weight_pct": 1.7615,
+        "shares": 12000,
+        "prev_weight_pct": 1.7224,
+        "delta_pct": 0.04
       },
       {
-        "code": "8464",
-        "name": "億豐",
-        "weight_pct": 1.4338,
-        "shares": 163000,
-        "prev_weight_pct": 1.3895,
+        "code": "2382",
+        "name": "廣達",
+        "weight_pct": 1.7289,
+        "shares": 266000,
+        "prev_weight_pct": 1.6879,
+        "delta_pct": 0.04
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "weight_pct": 1.5339,
+        "shares": 519000,
+        "prev_weight_pct": 1.4924,
         "delta_pct": 0.04
       },
       {
         "code": "2890",
         "name": "永豐金",
-        "weight_pct": 1.2658,
+        "weight_pct": 1.3024,
         "shares": 1443000,
-        "prev_weight_pct": 1.2301,
+        "prev_weight_pct": 1.2658,
         "delta_pct": 0.04
       },
       {
-        "code": "3653",
-        "name": "健策",
-        "weight_pct": 1.0652,
-        "shares": 9300,
-        "prev_weight_pct": 1.1077,
-        "delta_pct": -0.04
-      },
-      {
-        "code": "6515",
-        "name": "穎崴",
-        "weight_pct": 0.5855,
-        "shares": 7600,
-        "prev_weight_pct": 0.6257,
-        "delta_pct": -0.04
+        "code": "5274",
+        "name": "信驊",
+        "weight_pct": 1.1627,
+        "shares": 4300,
+        "prev_weight_pct": 1.1191,
+        "delta_pct": 0.04
       },
       {
         "code": "1303",
         "name": "南亞",
-        "weight_pct": 0.5129,
+        "weight_pct": 0.4695,
         "shares": 95000,
-        "prev_weight_pct": 0.548,
+        "prev_weight_pct": 0.5129,
         "delta_pct": -0.04
       },
       {
-        "code": "2303",
-        "name": "聯電",
-        "weight_pct": 2.0299,
-        "shares": 1003000,
-        "prev_weight_pct": 2.0637,
-        "delta_pct": -0.03
-      },
-      {
-        "code": "2412",
-        "name": "中華電",
-        "weight_pct": 0.9486,
-        "shares": 232000,
-        "prev_weight_pct": 0.9157,
+        "code": "1477",
+        "name": "聚陽",
+        "weight_pct": 2.9563,
+        "shares": 450600,
+        "prev_weight_pct": 2.925,
         "delta_pct": 0.03
       },
       {
-        "code": "4904",
-        "name": "遠傳",
-        "weight_pct": 0.744,
-        "shares": 292000,
-        "prev_weight_pct": 0.716,
+        "code": "2603",
+        "name": "長榮",
+        "weight_pct": 2.6154,
+        "shares": 424000,
+        "prev_weight_pct": 2.5877,
         "delta_pct": 0.03
       },
       {
-        "code": "7769",
-        "name": "鴻勁",
-        "weight_pct": 0.4204,
-        "shares": 6300,
-        "prev_weight_pct": 0.4495,
+        "code": "2884",
+        "name": "玉山金",
+        "weight_pct": 2.2149,
+        "shares": 2361000,
+        "prev_weight_pct": 2.2401,
         "delta_pct": -0.03
       },
       {
-        "code": "3037",
-        "name": "欣興",
-        "weight_pct": 0.4045,
-        "shares": 27600,
-        "prev_weight_pct": 0.4325,
-        "delta_pct": -0.03
-      },
-      {
-        "code": "2327",
-        "name": "國巨*",
-        "weight_pct": 0.3695,
-        "shares": 46000,
-        "prev_weight_pct": 0.3948,
-        "delta_pct": -0.03
+        "code": "1476",
+        "name": "儒鴻",
+        "weight_pct": 2.5479,
+        "shares": 264000,
+        "prev_weight_pct": 2.5241,
+        "delta_pct": 0.02
       },
       {
         "code": "5347",
         "name": "世界",
-        "weight_pct": 1.7544,
+        "weight_pct": 1.7342,
         "shares": 637000,
-        "prev_weight_pct": 1.7703,
+        "prev_weight_pct": 1.7544,
         "delta_pct": -0.02
+      },
+      {
+        "code": "3491",
+        "name": "昇達科",
+        "weight_pct": 1.5217,
+        "shares": 44960,
+        "prev_weight_pct": 1.5383,
+        "delta_pct": -0.02
+      },
+      {
+        "code": "3008",
+        "name": "大立光",
+        "weight_pct": 1.4595,
+        "shares": 15200,
+        "prev_weight_pct": 1.4367,
+        "delta_pct": 0.02
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "weight_pct": 0.7663,
+        "shares": 292000,
+        "prev_weight_pct": 0.744,
+        "delta_pct": 0.02
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "weight_pct": 0.7451,
+        "shares": 8300,
+        "prev_weight_pct": 0.7231,
+        "delta_pct": 0.02
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "weight_pct": 2.0392,
+        "shares": 59600,
+        "prev_weight_pct": 2.0248,
+        "delta_pct": 0.01
       },
       {
         "code": "3231",
         "name": "緯創",
-        "weight_pct": 1.7174,
+        "weight_pct": 1.7067,
         "shares": 475000,
-        "prev_weight_pct": 1.7361,
-        "delta_pct": -0.02
-      },
-      {
-        "code": "2382",
-        "name": "廣達",
-        "weight_pct": 1.6879,
-        "shares": 266000,
-        "prev_weight_pct": 1.6649,
-        "delta_pct": 0.02
-      },
-      {
-        "code": "2883",
-        "name": "凱基金",
-        "weight_pct": 1.2222,
-        "shares": 1786000,
-        "prev_weight_pct": 1.2054,
-        "delta_pct": 0.02
-      },
-      {
-        "code": "5904",
-        "name": "寶雅*",
-        "weight_pct": 1.9787,
-        "shares": 1208000,
-        "prev_weight_pct": 1.9889,
+        "prev_weight_pct": 1.7174,
         "delta_pct": -0.01
       },
       {
-        "code": "2357",
-        "name": "華碩",
-        "weight_pct": 0.9828,
-        "shares": 54000,
-        "prev_weight_pct": 0.9685,
+        "code": "2360",
+        "name": "致茂",
+        "weight_pct": 1.3319,
+        "shares": 54800,
+        "prev_weight_pct": 1.3431,
+        "delta_pct": -0.01
+      },
+      {
+        "code": "7828",
+        "name": "創新服務",
+        "weight_pct": 1.1547,
+        "shares": 39070,
+        "prev_weight_pct": 1.1424,
+        "delta_pct": 0.01
+      },
+      {
+        "code": "2412",
+        "name": "中華電",
+        "weight_pct": 0.9616,
+        "shares": 232000,
+        "prev_weight_pct": 0.9486,
+        "delta_pct": 0.01
+      },
+      {
+        "code": "2882",
+        "name": "國泰金",
+        "weight_pct": 0.8393,
+        "shares": 366000,
+        "prev_weight_pct": 0.8269,
+        "delta_pct": 0.01
+      },
+      {
+        "code": "6515",
+        "name": "穎崴",
+        "weight_pct": 0.5741,
+        "shares": 7600,
+        "prev_weight_pct": 0.5855,
+        "delta_pct": -0.01
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "weight_pct": 0.4818,
+        "shares": 94000,
+        "prev_weight_pct": 0.4699,
         "delta_pct": 0.01
       }
     ]
