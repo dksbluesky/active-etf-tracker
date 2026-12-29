@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T18:03:04Z",
+  "generated_at_utc": "2026-12-29T15:55:24Z",
   "methodology": {
     "analysis_window_trading_days": 252,
     "minimum_drawdown_pct": 8.0,
@@ -18,67 +18,67 @@
       "maximum_drawdown_pct": -41.0,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.69,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.41,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 9.29,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 1.68,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 11.41,
+          "weight_pct": 11.06,
           "shares": 1378000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 8.2,
+          "weight_pct": 8.33,
           "shares": 604000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.81,
+          "weight_pct": 6.07,
           "shares": 467000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 5.53,
+          "weight_pct": 5.48,
           "shares": 582000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 5.16,
+          "weight_pct": 5.34,
           "shares": 258000
         },
         {
           "code": "3044",
           "name": "健鼎",
-          "weight_pct": 4.67,
+          "weight_pct": 4.66,
           "shares": 2489000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 4.22,
+          "weight_pct": 4.46,
           "shares": 184000
         },
         {
           "code": "3661",
           "name": "世芯-KY",
-          "weight_pct": 4.05,
+          "weight_pct": 3.93,
           "shares": 272000
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 3.18,
+          "weight_pct": 3.19,
           "shares": 498000
         },
         {
@@ -103,10 +103,10 @@
       "maximum_drawdown_pct": -30.74,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 5.71,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 0.61,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 7.97,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 0.36,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -115,62 +115,62 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 19.5531,
+          "weight_pct": 19.2428,
           "shares": 388000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 5.0967,
+          "weight_pct": 5.2549,
           "shares": 61700
         },
         {
           "code": "2379",
           "name": "瑞昱",
-          "weight_pct": 3.2369,
+          "weight_pct": 3.2267,
           "shares": 153000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 2.9358,
+          "weight_pct": 2.9887,
           "shares": 248000
-        },
-        {
-          "code": "1477",
-          "name": "聚陽",
-          "weight_pct": 2.8208,
-          "shares": 410600
         },
         {
           "code": "6285",
           "name": "啟碁",
-          "weight_pct": 2.6469,
+          "weight_pct": 2.6101,
           "shares": 425000
         },
         {
           "code": "2603",
           "name": "長榮",
-          "weight_pct": 2.5752,
+          "weight_pct": 2.5647,
           "shares": 424000
         },
         {
           "code": "2891",
           "name": "中信金",
-          "weight_pct": 2.4627,
+          "weight_pct": 2.4743,
           "shares": 1860000
         },
         {
           "code": "1476",
           "name": "儒鴻",
-          "weight_pct": 2.3784,
+          "weight_pct": 2.3005,
           "shares": 264000
         },
         {
           "code": "6669",
           "name": "緯穎",
-          "weight_pct": 2.2456,
+          "weight_pct": 2.2652,
           "shares": 59600
+        },
+        {
+          "code": "1477",
+          "name": "聚陽",
+          "weight_pct": 2.247,
+          "shares": 342600
         }
       ],
       "rebound_leaders": [],
@@ -188,73 +188,73 @@
       "maximum_drawdown_pct": -38.64,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 3.85,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -1.25,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 8.69,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 1.08,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 18.09,
+          "weight_pct": 17.58,
           "shares": 9000000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.18,
+          "weight_pct": 7.31,
           "shares": 2180000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 6.93,
+          "weight_pct": 6.87,
           "shares": 3000000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 5.83,
+          "weight_pct": 6.04,
           "shares": 1200000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 4.89,
+          "weight_pct": 5.12,
           "shares": 1620000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 4.83,
+          "weight_pct": 5.11,
           "shares": 845000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 4.0,
+          "weight_pct": 4.23,
           "shares": 7620000
         },
         {
           "code": "6669",
           "name": "緯穎",
-          "weight_pct": 3.86,
+          "weight_pct": 3.85,
           "shares": 2570956
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 3.14,
+          "weight_pct": 3.16,
           "shares": 6650000
         },
         {
           "code": "6223",
           "name": "旺矽",
-          "weight_pct": 2.8,
+          "weight_pct": 2.86,
           "shares": 1000000
         }
       ],
@@ -273,10 +273,10 @@
       "maximum_drawdown_pct": -31.46,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 5.32,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 0.22,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 8.63,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 1.02,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -285,62 +285,62 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 23.10955645,
+          "weight_pct": 22.70156499,
           "shares": 377000
         },
         {
           "code": "FUTURE_04315f3e87dd5601",
           "name": "臺股期貨01/27",
-          "weight_pct": 16.69349419,
+          "weight_pct": 16.71428118,
           "shares": 76
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 6.581282116,
+          "weight_pct": 6.773284493,
           "shares": 65500
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 3.326256388,
+          "weight_pct": 3.37999453,
           "shares": 231000
         },
         {
           "code": "2317",
           "name": "鴻海",
-          "weight_pct": 3.269092591,
+          "weight_pct": 3.266962246,
           "shares": 507000
         },
         {
           "code": "2885",
           "name": "元大金",
-          "weight_pct": 3.206449628,
+          "weight_pct": 3.196510463,
           "shares": 1931960
         },
         {
           "code": "2379",
           "name": "瑞昱",
-          "weight_pct": 2.779253499,
+          "weight_pct": 2.76545007,
           "shares": 108000
         },
         {
           "code": "2395",
           "name": "研華",
-          "weight_pct": 2.470331897,
+          "weight_pct": 2.499485133,
           "shares": 106000
-        },
-        {
-          "code": "2887",
-          "name": "台新新光金",
-          "weight_pct": 2.266303202,
-          "shares": 2500150
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 2.210217826,
+          "weight_pct": 2.339996213,
           "shares": 24000
+        },
+        {
+          "code": "2887",
+          "name": "台新新光金",
+          "weight_pct": 2.226591037,
+          "shares": 2500150
         }
       ],
       "rebound_leaders": [],
@@ -358,10 +358,10 @@
       "maximum_drawdown_pct": -43.51,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 5.92,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 0.82,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 10.77,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 3.16,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -370,67 +370,67 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 9.7988,
+          "weight_pct": 9.5166,
           "shares": 769000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.8116,
+          "weight_pct": 7.9482,
           "shares": 374000
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 7.6652,
+          "weight_pct": 7.7132,
           "shares": 780000
         },
         {
           "code": "5274",
           "name": "信驊",
-          "weight_pct": 5.9636,
+          "weight_pct": 5.9707,
           "shares": 103300
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 5.2395,
-          "shares": 358000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 5.0336,
+          "weight_pct": 5.3253,
           "shares": 139000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 5.1963,
+          "shares": 358000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 4.9238,
+          "weight_pct": 5.1028,
           "shares": 160000
-        },
-        {
-          "code": "3661",
-          "name": "世芯-KY",
-          "weight_pct": 4.2594,
-          "shares": 186000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 4.0584,
+          "weight_pct": 4.2479,
           "shares": 212000
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "weight_pct": 4.1465,
+          "shares": 186000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 3.541,
+          "weight_pct": 3.5573,
           "shares": 1183000
         },
         {
           "code": "6223",
           "name": "旺矽",
-          "weight_pct": 3.2447,
+          "weight_pct": 3.3123,
           "shares": 183000
         }
       ],
@@ -449,10 +449,10 @@
       "maximum_drawdown_pct": -43.27,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 2,
-      "etf_rebound_return_pct": 2.22,
-      "market_return_pct": 1.61,
-      "outperformance_pp": 0.61,
+      "elapsed_trading_days": 3,
+      "etf_rebound_return_pct": 6.83,
+      "market_return_pct": 4.03,
+      "outperformance_pp": 2.8,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -461,62 +461,62 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 9.06,
+          "weight_pct": 8.77,
           "shares": 8279000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 6.18,
-          "shares": 3439000
+          "weight_pct": 6.55,
+          "shares": 3595000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 5.99,
-          "shares": 4759000
+          "weight_pct": 6.14,
+          "shares": 4939000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.67,
-          "shares": 3440000
+          "weight_pct": 6.1,
+          "shares": 3550000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 4.52,
+          "weight_pct": 4.67,
           "shares": 1707000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 4.36,
-          "shares": 16932000
+          "weight_pct": 4.61,
+          "shares": 17882000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 3.49,
+          "weight_pct": 3.68,
           "shares": 1120000
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 3.3,
-          "shares": 3897000
+          "weight_pct": 3.54,
+          "shares": 4177000
         },
         {
           "code": "6223",
           "name": "旺矽",
-          "weight_pct": 2.9,
-          "shares": 1900000
+          "weight_pct": 3.34,
+          "shares": 2150000
         },
         {
           "code": "2308",
           "name": "台達電",
-          "weight_pct": 2.38,
-          "shares": 4403000
+          "weight_pct": 2.56,
+          "shares": 4703000
         }
       ],
       "rebound_leaders": [],
@@ -534,10 +534,10 @@
       "maximum_drawdown_pct": -41.64,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 5.44,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 0.34,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 9.92,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 2.31,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -546,26 +546,26 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 13.76,
+          "weight_pct": 13.27,
           "shares": 1122000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.64,
+          "weight_pct": 7.72,
           "shares": 380000
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 6.56,
-          "shares": 466000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 6.32,
+          "weight_pct": 6.57,
           "shares": 343000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 6.47,
+          "shares": 466000
         },
         {
           "code": "2345",
@@ -576,13 +576,13 @@
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 4.71,
+          "weight_pct": 4.85,
           "shares": 159000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 4.56,
+          "weight_pct": 4.8,
           "shares": 131000
         },
         {
@@ -594,14 +594,14 @@
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 3.74,
+          "weight_pct": 3.93,
           "shares": 1170000
         },
         {
-          "code": "3661",
-          "name": "世芯-KY",
-          "weight_pct": 2.31,
-          "shares": 105000
+          "code": "2308",
+          "name": "台達電",
+          "weight_pct": 2.32,
+          "shares": 381000
         }
       ],
       "rebound_leaders": [],
@@ -619,62 +619,68 @@
       "maximum_drawdown_pct": -39.42,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 2,
-      "etf_rebound_return_pct": 0.75,
-      "market_return_pct": 1.61,
-      "outperformance_pp": -0.86,
+      "elapsed_trading_days": 3,
+      "etf_rebound_return_pct": 4.48,
+      "market_return_pct": 4.03,
+      "outperformance_pp": 0.45,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 7.21,
+          "weight_pct": 7.09,
           "shares": 37500
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 5.38,
+          "weight_pct": 5.51,
           "shares": 16999
         },
         {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 4.64,
-          "shares": 20900
+          "code": "3653",
+          "name": "健策",
+          "weight_pct": 4.76,
+          "shares": 9800
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 4.62,
+          "weight_pct": 4.67,
           "shares": 31000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 4.62,
+          "shares": 20900
         },
         {
           "code": "2542",
           "name": "興富發",
-          "weight_pct": 4.24,
+          "weight_pct": 4.15,
           "shares": 1250000
         },
         {
           "code": "2395",
           "name": "研華",
-          "weight_pct": 3.97,
+          "weight_pct": 3.99,
           "shares": 54000
-        },
-        {
-          "code": "5434",
-          "name": "崇越",
-          "weight_pct": 3.44,
-          "shares": 91000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 3.43,
+          "weight_pct": 3.64,
           "shares": 67999
+        },
+        {
+          "code": "5434",
+          "name": "崇越",
+          "weight_pct": 3.35,
+          "shares": 91000
         },
         {
           "code": "6669",
@@ -685,14 +691,14 @@
         {
           "code": "2308",
           "name": "台達電",
-          "weight_pct": 3.24,
+          "weight_pct": 3.3,
           "shares": 34000
         },
         {
-          "code": "3653",
-          "name": "健策",
-          "weight_pct": 3.17,
-          "shares": 6800
+          "code": "8996",
+          "name": "高力",
+          "weight_pct": 3.07,
+          "shares": 28000
         }
       ],
       "rebound_leaders": [],
@@ -710,10 +716,10 @@
       "maximum_drawdown_pct": -38.52,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 12.29,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 7.19,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 17.08,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 9.47,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -722,92 +728,92 @@
         {
           "code": "3529",
           "name": "力旺",
-          "weight_pct": 10.07,
+          "weight_pct": 10.08,
           "shares": 50000
         },
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 8.92,
+          "weight_pct": 8.66,
           "shares": 80000
         },
         {
           "code": "3661",
           "name": "世芯-KY",
-          "weight_pct": 7.22,
+          "weight_pct": 7.02,
           "shares": 36000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 6.4,
+          "weight_pct": 6.51,
           "shares": 35000
-        },
-        {
-          "code": "3008",
-          "name": "大立光",
-          "weight_pct": 5.13,
-          "shares": 24000
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 5.13,
-          "shares": 40000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.03,
+          "weight_pct": 5.26,
           "shares": 30000
         },
         {
           "code": "3105",
           "name": "穩懋",
-          "weight_pct": 4.97,
+          "weight_pct": 5.26,
           "shares": 180000
         },
         {
-          "code": "3491",
-          "name": "昇達科",
-          "weight_pct": 4.75,
-          "shares": 60000
+          "code": "3008",
+          "name": "大立光",
+          "weight_pct": 5.17,
+          "shares": 24000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 5.08,
+          "shares": 40000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 4.58,
+          "weight_pct": 4.74,
           "shares": 17000
+        },
+        {
+          "code": "3491",
+          "name": "昇達科",
+          "weight_pct": 4.52,
+          "shares": 60000
         },
         {
           "code": "8996",
           "name": "高力",
-          "weight_pct": 4.18,
+          "weight_pct": 4.41,
           "shares": 70000
         },
         {
           "code": "3081",
           "name": "聯亞",
-          "weight_pct": 4.17,
+          "weight_pct": 4.22,
           "shares": 60000
         },
         {
           "code": "2455",
           "name": "全新",
-          "weight_pct": 3.4,
+          "weight_pct": 3.59,
           "shares": 250000
-        },
-        {
-          "code": "4749",
-          "name": "新應材",
-          "weight_pct": 3.25,
-          "shares": 100000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 3.09,
+          "weight_pct": 3.27,
           "shares": 10000
+        },
+        {
+          "code": "4749",
+          "name": "新應材",
+          "weight_pct": 3.03,
+          "shares": 100000
         }
       ],
       "rebound_leaders": [],
@@ -825,74 +831,74 @@
       "maximum_drawdown_pct": -30.02,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.63,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.47,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 9.57,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 1.96,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 10.9495,
+          "weight_pct": 10.5914,
           "shares": 295000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 7.173,
+          "weight_pct": 7.5581,
           "shares": 68000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 7.0342,
+          "weight_pct": 6.9482,
           "shares": 165000
         },
         {
           "code": "3081",
           "name": "聯亞",
-          "weight_pct": 6.3554,
+          "weight_pct": 6.413,
           "shares": 275000
-        },
-        {
-          "code": "3653",
-          "name": "健策",
-          "weight_pct": 5.8266,
-          "shares": 65000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.2417,
-          "shares": 94000
+          "weight_pct": 6.0458,
+          "shares": 104000
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "weight_pct": 6.0142,
+          "shares": 65000
+        },
+        {
+          "code": "3529",
+          "name": "力旺",
+          "weight_pct": 3.8777,
+          "shares": 58000
         },
         {
           "code": "3491",
           "name": "昇達科",
-          "weight_pct": 3.9524,
+          "weight_pct": 3.7497,
           "shares": 150000
         },
         {
           "code": "5274",
           "name": "信驊",
-          "weight_pct": 3.0269,
+          "weight_pct": 3.0184,
           "shares": 18000
         },
         {
-          "code": "3529",
-          "name": "力旺",
-          "weight_pct": 2.8126,
-          "shares": 42000
-        },
-        {
-          "code": "2368",
-          "name": "金像電",
-          "weight_pct": 2.7449,
-          "shares": 260000
+          "code": "3661",
+          "name": "世芯-KY",
+          "weight_pct": 2.9104,
+          "shares": 45000
         }
       ],
       "rebound_leaders": [],
@@ -910,79 +916,79 @@
       "maximum_drawdown_pct": -23.8,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 2,
-      "etf_rebound_return_pct": 2.25,
-      "market_return_pct": 1.61,
-      "outperformance_pp": 0.64,
+      "elapsed_trading_days": 3,
+      "etf_rebound_return_pct": 8.65,
+      "market_return_pct": 4.03,
+      "outperformance_pp": 4.62,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
-          "code": "3653",
-          "name": "健策",
-          "weight_pct": 6.88,
-          "shares": 3000
-        },
-        {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 6.75,
+          "weight_pct": 6.73,
           "shares": 2500
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "weight_pct": 6.72,
+          "shares": 3000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 6.55,
+          "weight_pct": 6.12,
           "shares": 6000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.71,
+          "weight_pct": 5.63,
           "shares": 4000
         },
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 5.7,
+          "weight_pct": 5.22,
           "shares": 6000
-        },
-        {
-          "code": "5274",
-          "name": "信驊",
-          "weight_pct": 5.38,
-          "shares": 1250
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 5.2,
+          "weight_pct": 5.19,
           "shares": 21000
+        },
+        {
+          "code": "5274",
+          "name": "信驊",
+          "weight_pct": 5.08,
+          "shares": 1250
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 4.67,
+          "weight_pct": 4.48,
           "shares": 3000
         },
         {
           "code": "6274",
           "name": "台燿",
-          "weight_pct": 3.89,
+          "weight_pct": 3.83,
           "shares": 17000
         },
         {
           "code": "2368",
           "name": "金像電",
-          "weight_pct": 3.51,
+          "weight_pct": 3.38,
           "shares": 13000
         },
         {
           "code": "8996",
           "name": "高力",
-          "weight_pct": 3.05,
+          "weight_pct": 3.04,
           "shares": 6000
         }
       ],
@@ -1001,73 +1007,73 @@
       "maximum_drawdown_pct": -42.51,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.32,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.78,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 9.42,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 1.81,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 11.41,
+          "weight_pct": 11.0,
           "shares": 753000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 6.58,
+          "weight_pct": 6.65,
           "shares": 265000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.31,
+          "weight_pct": 5.51,
           "shares": 233000
         },
         {
           "code": "1303",
           "name": "南亞",
-          "weight_pct": 3.74,
+          "weight_pct": 3.76,
           "shares": 2900000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 3.53,
+          "weight_pct": 3.7,
           "shares": 84000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 3.51,
+          "weight_pct": 3.61,
           "shares": 96000
         },
         {
           "code": "2317",
           "name": "鴻海",
-          "weight_pct": 3.36,
+          "weight_pct": 3.3,
           "shares": 2108000
         },
         {
           "code": "2308",
           "name": "台達電",
-          "weight_pct": 3.02,
+          "weight_pct": 3.03,
           "shares": 404000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 2.87,
+          "weight_pct": 3.01,
           "shares": 725000
         },
         {
           "code": "6213",
           "name": "聯茂",
-          "weight_pct": 2.84,
+          "weight_pct": 2.81,
           "shares": 969000
         }
       ],
@@ -1086,91 +1092,91 @@
       "maximum_drawdown_pct": -43.09,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.25,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.85,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 9.85,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 2.24,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 18.24,
+          "weight_pct": 17.58,
           "shares": 20216000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 8.01,
+          "weight_pct": 7.88,
           "shares": 7732000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.09,
+          "weight_pct": 7.16,
           "shares": 4793000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 6.72,
+          "weight_pct": 6.98,
           "shares": 4959000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 5.86,
+          "weight_pct": 6.02,
           "shares": 2689000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 5.81,
+          "weight_pct": 5.79,
           "shares": 27417000
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 5.66,
+          "weight_pct": 5.65,
           "shares": 8132000
-        },
-        {
-          "code": "TX:2027-01:B",
-          "name": "台指期貨",
-          "weight_pct": 4.96,
-          "shares": 1533
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 4.91,
+          "weight_pct": 5.15,
           "shares": 20843000
+        },
+        {
+          "code": "TX:2027-01:B",
+          "name": "台指期貨",
+          "weight_pct": 4.87,
+          "shares": 1533
         },
         {
           "code": "2308",
           "name": "台達電",
-          "weight_pct": 3.61,
+          "weight_pct": 3.62,
           "shares": 8106000
         },
         {
           "code": "6223",
           "name": "旺矽",
-          "weight_pct": 3.53,
-          "shares": 2813000
+          "weight_pct": 3.6,
+          "shares": 2833000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 3.3,
+          "weight_pct": 3.47,
           "shares": 1288000
         },
         {
           "code": "2327",
           "name": "國巨*",
-          "weight_pct": 3.27,
+          "weight_pct": 3.26,
           "shares": 23519000
         }
       ],
@@ -1189,10 +1195,10 @@
       "maximum_drawdown_pct": -44.27,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 10.47,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 5.37,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 15.55,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 7.94,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -1201,61 +1207,61 @@
         {
           "code": "3105",
           "name": "穩懋",
-          "weight_pct": 9.8234,
-          "shares": 7056000
-        },
-        {
-          "code": "2330",
-          "name": "台積電",
-          "weight_pct": 9.0456,
-          "shares": 1609000
+          "weight_pct": 9.9974,
+          "shares": 6800000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 8.8188,
+          "weight_pct": 8.9613,
           "shares": 957000
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "weight_pct": 8.7734,
+          "shares": 1609000
         },
         {
           "code": "6139",
           "name": "亞翔",
-          "weight_pct": 6.3823,
+          "weight_pct": 6.3065,
           "shares": 4018000
         },
         {
           "code": "3491",
           "name": "昇達科",
-          "weight_pct": 5.308,
+          "weight_pct": 5.0494,
           "shares": 1330000
         },
         {
           "code": "2316",
           "name": "楠梓電",
-          "weight_pct": 4.3641,
+          "weight_pct": 4.1001,
           "shares": 10449000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 3.1166,
+          "weight_pct": 3.2578,
           "shares": 369000
         },
         {
           "code": "5536",
           "name": "聖暉*",
-          "weight_pct": 3.0887,
-          "shares": 1574000
+          "weight_pct": 3.252,
+          "shares": 1630000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 3.0348,
+          "weight_pct": 3.0058,
           "shares": 470000
         },
         {
           "code": "3008",
           "name": "大立光",
-          "weight_pct": 2.9069,
+          "weight_pct": 2.9272,
           "shares": 270000
         }
       ],
@@ -1274,10 +1280,10 @@
       "maximum_drawdown_pct": -34.54,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 6.63,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 1.53,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 10.55,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 2.94,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -1286,61 +1292,61 @@
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 3.64,
+          "weight_pct": 3.86,
           "shares": 50000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 3.4,
+          "weight_pct": 3.47,
           "shares": 81000
         },
         {
           "code": "2603",
           "name": "長榮",
-          "weight_pct": 3.09,
+          "weight_pct": 3.04,
           "shares": 1001000
         },
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 2.94,
+          "weight_pct": 2.87,
           "shares": 115000
         },
         {
           "code": "2618",
           "name": "長榮航",
-          "weight_pct": 2.93,
+          "weight_pct": 2.83,
           "shares": 5287000
         },
         {
           "code": "6505",
           "name": "台塑化",
-          "weight_pct": 2.64,
+          "weight_pct": 2.71,
           "shares": 2983000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 2.6,
+          "weight_pct": 2.62,
           "shares": 432000
         },
         {
           "code": "9933",
           "name": "中鼎",
-          "weight_pct": 2.42,
+          "weight_pct": 2.36,
           "shares": 3481000
         },
         {
           "code": "1303",
           "name": "南亞",
-          "weight_pct": 2.32,
+          "weight_pct": 2.35,
           "shares": 1063000
         },
         {
           "code": "1326",
           "name": "台化",
-          "weight_pct": 2.23,
+          "weight_pct": 2.28,
           "shares": 3095000
         }
       ],
@@ -1359,10 +1365,10 @@
       "maximum_drawdown_pct": -40.36,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 11.46,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 6.36,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 16.17,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 8.56,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -1371,43 +1377,55 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 10.59,
+          "weight_pct": 10.27,
           "shares": 1193000
         },
         {
           "code": "6531",
           "name": "愛普*",
-          "weight_pct": 4.2,
+          "weight_pct": 4.29,
           "shares": 2427000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 3.94,
+          "weight_pct": 3.95,
           "shares": 1889000
         },
         {
-          "code": "3036",
-          "name": "文曄",
-          "weight_pct": 3.47,
-          "shares": 3701000
+          "code": "3189",
+          "name": "景碩",
+          "weight_pct": 3.73,
+          "shares": 2368000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 3.15,
+          "weight_pct": 3.29,
           "shares": 236000
+        },
+        {
+          "code": "3036",
+          "name": "文曄",
+          "weight_pct": 3.17,
+          "shares": 3618000
+        },
+        {
+          "code": "8046",
+          "name": "南電",
+          "weight_pct": 3.17,
+          "shares": 1582000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 2.97,
+          "weight_pct": 3.14,
           "shares": 1285000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 2.97,
+          "weight_pct": 3.14,
           "shares": 121000
         },
         {
@@ -1415,18 +1433,6 @@
           "name": "聯電",
           "weight_pct": 2.93,
           "shares": 8583000
-        },
-        {
-          "code": "6285",
-          "name": "啟碁",
-          "weight_pct": 2.84,
-          "shares": 2587000
-        },
-        {
-          "code": "6669",
-          "name": "緯穎",
-          "weight_pct": 2.73,
-          "shares": 411036
         }
       ],
       "rebound_leaders": [],
@@ -1444,97 +1450,97 @@
       "maximum_drawdown_pct": -44.22,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 2,
-      "etf_rebound_return_pct": 2.15,
-      "market_return_pct": 1.61,
-      "outperformance_pp": 0.54,
+      "elapsed_trading_days": 3,
+      "etf_rebound_return_pct": 7.23,
+      "market_return_pct": 4.03,
+      "outperformance_pp": 3.2,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 8.1477,
-          "shares": 52000
-        },
-        {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 7.788,
+          "weight_pct": 7.6891,
           "shares": 38000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 7.6219,
+          "shares": 52000
         },
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 7.3665,
+          "weight_pct": 6.7483,
           "shares": 54000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 6.5908,
+          "weight_pct": 6.5769,
           "shares": 17000
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "weight_pct": 6.0374,
-          "shares": 27000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 5.9303,
+          "weight_pct": 5.797,
           "shares": 18000
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "weight_pct": 5.7944,
+          "shares": 27000
         },
         {
           "code": "9933",
           "name": "中鼎",
-          "weight_pct": 5.5151,
+          "weight_pct": 5.0572,
           "shares": 1488000
-        },
-        {
-          "code": "3491",
-          "name": "昇達科",
-          "weight_pct": 5.0358,
-          "shares": 52000
         },
         {
           "code": "3264",
           "name": "欣銓",
-          "weight_pct": 4.7575,
+          "weight_pct": 4.6116,
           "shares": 530000
+        },
+        {
+          "code": "3491",
+          "name": "昇達科",
+          "weight_pct": 4.5246,
+          "shares": 52000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 4.1278,
+          "weight_pct": 4.1186,
           "shares": 116000
         },
         {
           "code": "6223",
           "name": "旺矽",
-          "weight_pct": 3.9863,
+          "weight_pct": 3.8384,
           "shares": 21000
         },
         {
           "code": "1303",
           "name": "南亞",
-          "weight_pct": 3.6819,
+          "weight_pct": 3.5172,
           "shares": 317000
         },
         {
           "code": "2395",
           "name": "研華",
-          "weight_pct": 3.4749,
+          "weight_pct": 3.2787,
           "shares": 67000
         },
         {
           "code": "8996",
           "name": "高力",
-          "weight_pct": 3.1405,
+          "weight_pct": 3.1263,
           "shares": 43000
         }
       ],
@@ -1553,91 +1559,91 @@
       "maximum_drawdown_pct": -51.85,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.97,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.13,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 11.68,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 4.07,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 17.194,
+          "weight_pct": 16.366,
           "shares": 4000000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 9.364,
+          "weight_pct": 9.606,
           "shares": 1450000
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 8.887,
-          "shares": 1800000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 8.807,
+          "weight_pct": 8.783,
           "shares": 1250000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 8.638,
+          "shares": 1800000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 6.546,
+          "weight_pct": 6.788,
           "shares": 550000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 6.503,
+          "weight_pct": 6.742,
           "shares": 5800000
         },
         {
           "code": "1303",
           "name": "南亞",
-          "weight_pct": 5.49,
+          "weight_pct": 5.449,
           "shares": 15000000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 4.983,
+          "weight_pct": 5.061,
           "shares": 480000
         },
         {
           "code": "3711",
           "name": "日月光投控",
-          "weight_pct": 4.847,
+          "weight_pct": 4.772,
           "shares": 4800000
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 4.807,
+          "weight_pct": 4.741,
           "shares": 1450000
         },
         {
           "code": "3189",
           "name": "景碩",
-          "weight_pct": 3.609,
+          "weight_pct": 3.743,
           "shares": 5000000
         },
         {
           "code": "5274",
           "name": "信驊",
-          "weight_pct": 3.418,
+          "weight_pct": 3.354,
           "shares": 175500
         },
         {
           "code": "3529",
           "name": "力旺",
-          "weight_pct": 3.18,
+          "weight_pct": 3.124,
           "shares": 410000
         }
       ],
@@ -1656,85 +1662,85 @@
       "maximum_drawdown_pct": -47.8,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.36,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.74,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 10.42,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 2.81,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 7.3961,
+          "weight_pct": 7.0682,
           "shares": 1246000
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "weight_pct": 6.2792,
-          "shares": 921000
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 6.203,
+          "weight_pct": 6.142,
           "shares": 1355000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 6.1279,
+          "shares": 921000
         },
         {
           "code": "8996",
           "name": "高力",
-          "weight_pct": 5.5391,
+          "weight_pct": 5.7523,
           "shares": 1743000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.5023,
+          "weight_pct": 5.6672,
           "shares": 617000
         },
         {
           "code": "3008",
           "name": "大立光",
-          "weight_pct": 4.7062,
+          "weight_pct": 4.6696,
           "shares": 414000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 4.5827,
+          "weight_pct": 4.5883,
           "shares": 471000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 4.2511,
+          "weight_pct": 4.4255,
           "shares": 252000
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 4.1666,
+          "weight_pct": 4.337,
           "shares": 2691000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 3.9774,
+          "weight_pct": 4.1408,
           "shares": 242000
         },
         {
           "code": "3661",
           "name": "世芯-KY",
-          "weight_pct": 3.9044,
+          "weight_pct": 3.7401,
           "shares": 366000
         },
         {
           "code": "6223",
           "name": "旺矽",
-          "weight_pct": 3.0065,
+          "weight_pct": 3.0201,
           "shares": 364000
         }
       ],
@@ -1753,74 +1759,74 @@
       "maximum_drawdown_pct": -44.95,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.68,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.42,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 10.84,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 3.23,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 12.86,
+          "weight_pct": 12.36,
           "shares": 405000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 8.35,
-          "shares": 175000
-        },
-        {
-          "code": "3491",
-          "name": "昇達科",
-          "weight_pct": 6.43,
-          "shares": 285000
-        },
-        {
-          "code": "3105",
-          "name": "穩懋",
-          "weight_pct": 6.28,
-          "shares": 799000
+          "weight_pct": 8.05,
+          "shares": 163000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 4.33,
-          "shares": 48000
+          "weight_pct": 5.1,
+          "shares": 54000
         },
         {
-          "code": "3711",
-          "name": "日月光投控",
-          "weight_pct": 3.87,
-          "shares": 519000
+          "code": "3105",
+          "name": "穩懋",
+          "weight_pct": 5.01,
+          "shares": 609000
         },
         {
-          "code": "3037",
-          "name": "欣興",
-          "weight_pct": 3.84,
-          "shares": 463000
-        },
-        {
-          "code": "3189",
-          "name": "景碩",
-          "weight_pct": 3.09,
-          "shares": 580000
-        },
-        {
-          "code": "1303",
-          "name": "南亞",
-          "weight_pct": 3.04,
-          "shares": 1126000
+          "code": "2454",
+          "name": "聯發科",
+          "weight_pct": 4.66,
+          "shares": 89000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 2.91,
-          "shares": 38000
+          "weight_pct": 3.62,
+          "shares": 46000
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "weight_pct": 3.51,
+          "shares": 98000
+        },
+        {
+          "code": "3037",
+          "name": "欣興",
+          "weight_pct": 3.49,
+          "shares": 403000
+        },
+        {
+          "code": "3529",
+          "name": "力旺",
+          "weight_pct": 3.3,
+          "shares": 58000
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "weight_pct": 3.17,
+          "shares": 427000
         }
       ],
       "rebound_leaders": [],
@@ -1838,10 +1844,10 @@
       "maximum_drawdown_pct": -42.27,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 2,
-      "etf_rebound_return_pct": 2.08,
-      "market_return_pct": 1.61,
-      "outperformance_pp": 0.47,
+      "elapsed_trading_days": 3,
+      "etf_rebound_return_pct": 6.79,
+      "market_return_pct": 4.03,
+      "outperformance_pp": 2.76,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -1850,49 +1856,49 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 16.97,
+          "weight_pct": 16.45,
           "shares": 192000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.84,
+          "weight_pct": 7.95,
           "shares": 54101
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "weight_pct": 6.73,
+          "shares": 30500
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 6.75,
+          "weight_pct": 6.68,
           "shares": 66500
         },
         {
           "code": "3037",
           "name": "欣興",
-          "weight_pct": 5.86,
+          "weight_pct": 6.18,
           "shares": 254001
-        },
-        {
-          "code": "3653",
-          "name": "健策",
-          "weight_pct": 5.23,
-          "shares": 24500
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 4.38,
+          "weight_pct": 4.57,
           "shares": 33002
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 4.16,
+          "weight_pct": 4.39,
           "shares": 16550
         },
         {
           "code": "2345",
           "name": "智邦",
-          "weight_pct": 3.96,
+          "weight_pct": 3.97,
           "shares": 58000
         },
         {
@@ -1902,10 +1908,10 @@
           "shares": 166002
         },
         {
-          "code": "3044",
-          "name": "健鼎",
-          "weight_pct": 2.79,
-          "shares": 139000
+          "code": "2308",
+          "name": "台達電",
+          "weight_pct": 2.77,
+          "shares": 63000
         }
       ],
       "rebound_leaders": [],
@@ -1923,10 +1929,10 @@
       "maximum_drawdown_pct": -45.13,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 6.66,
-      "market_return_pct": 5.1,
-      "outperformance_pp": 1.56,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 11.68,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 4.07,
       "recovery_status": "Still recovering",
       "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
@@ -1935,61 +1941,61 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 9.49,
+          "weight_pct": 9.18,
           "shares": 145000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.51,
+          "weight_pct": 7.59,
           "shares": 70000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 6.02,
+          "weight_pct": 5.93,
           "shares": 80000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 5.22,
+          "weight_pct": 5.37,
           "shares": 33000
-        },
-        {
-          "code": "3711",
-          "name": "日月光投控",
-          "weight_pct": 5.08,
-          "shares": 330000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 5.02,
+          "weight_pct": 5.22,
           "shares": 51000
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "weight_pct": 5.07,
+          "shares": 330000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 3.35,
+          "weight_pct": 3.52,
           "shares": 18000
         },
         {
           "code": "2308",
           "name": "台達電",
-          "weight_pct": 3.13,
+          "weight_pct": 3.15,
           "shares": 97000
         },
         {
           "code": "3008",
           "name": "大立光",
-          "weight_pct": 3.01,
-          "shares": 24000
+          "weight_pct": 3.14,
+          "shares": 25000
         },
         {
           "code": "5274",
           "name": "信驊",
-          "weight_pct": 2.91,
+          "weight_pct": 2.89,
           "shares": 9800
         }
       ],
@@ -2008,10 +2014,10 @@
       "maximum_drawdown_pct": -45.37,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 8,
-      "etf_rebound_return_pct": 1.07,
-      "market_return_pct": 4.9,
-      "outperformance_pp": -3.83,
+      "elapsed_trading_days": 9,
+      "etf_rebound_return_pct": 5.22,
+      "market_return_pct": 7.4,
+      "outperformance_pp": -2.18,
       "recovery_status": "Still recovering",
       "market_status": "Lagged",
       "continuity_status": "Insufficient data",
@@ -2020,62 +2026,68 @@
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 9.07,
+          "weight_pct": 8.82,
           "shares": 178000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 7.27,
+          "weight_pct": 7.4,
           "shares": 87000
-        },
-        {
-          "code": "4958",
-          "name": "臻鼎-KY",
-          "weight_pct": 5.16,
-          "shares": 831000
         },
         {
           "code": "3443",
           "name": "創意",
-          "weight_pct": 5.07,
+          "weight_pct": 5.37,
           "shares": 35000
         },
         {
           "code": "3491",
           "name": "昇達科",
-          "weight_pct": 4.59,
+          "weight_pct": 4.38,
           "shares": 127000
         },
         {
           "code": "6526",
           "name": "達發",
-          "weight_pct": 4.28,
+          "weight_pct": 4.31,
           "shares": 203000
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY",
+          "weight_pct": 4.08,
+          "shares": 652000
         },
         {
           "code": "2383",
           "name": "台光電",
-          "weight_pct": 3.83,
+          "weight_pct": 4.01,
           "shares": 50000
-        },
-        {
-          "code": "6278",
-          "name": "台表科",
-          "weight_pct": 3.71,
-          "shares": 992000
         },
         {
           "code": "3017",
           "name": "奇鋐",
-          "weight_pct": 3.69,
+          "weight_pct": 3.66,
           "shares": 63000
+        },
+        {
+          "code": "6278",
+          "name": "台表科",
+          "weight_pct": 3.65,
+          "shares": 992000
         },
         {
           "code": "3661",
           "name": "世芯-KY",
-          "weight_pct": 3.3,
+          "weight_pct": 3.21,
           "shares": 36000
+        },
+        {
+          "code": "3008",
+          "name": "大立光",
+          "weight_pct": 3.05,
+          "shares": 31000
         }
       ],
       "rebound_leaders": [],
@@ -2093,61 +2105,67 @@
       "maximum_drawdown_pct": -35.85,
       "recovery_date": null,
       "trading_days_to_recover": null,
-      "elapsed_trading_days": 24,
-      "etf_rebound_return_pct": 4.11,
-      "market_return_pct": 5.1,
-      "outperformance_pp": -0.99,
+      "elapsed_trading_days": 25,
+      "etf_rebound_return_pct": 7.81,
+      "market_return_pct": 7.61,
+      "outperformance_pp": 0.2,
       "recovery_status": "Still recovering",
-      "market_status": "Lagged",
+      "market_status": "Outperformed",
       "continuity_status": "Insufficient data",
       "core_holdings_near_low": [],
       "current_core_holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "weight_pct": 7.3,
+          "weight_pct": 7.12,
           "shares": 288000
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "weight_pct": 4.61,
+          "weight_pct": 4.71,
           "shares": 111000
         },
         {
           "code": "3653",
           "name": "健策",
-          "weight_pct": 4.1,
+          "weight_pct": 4.27,
           "shares": 67000
         },
         {
           "code": "2382",
           "name": "廣達",
-          "weight_pct": 3.7,
+          "weight_pct": 3.54,
           "shares": 1048500
-        },
-        {
-          "code": "2383",
-          "name": "台光電",
-          "weight_pct": 3.16,
-          "shares": 83000
         },
         {
           "code": "2059",
           "name": "川湖",
-          "weight_pct": 3.16,
+          "weight_pct": 3.36,
           "shares": 45000
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "weight_pct": 3.32,
+          "shares": 83000
         },
         {
           "code": "2603",
           "name": "長榮",
-          "weight_pct": 2.81,
+          "weight_pct": 2.78,
           "shares": 921000
+        },
+        {
+          "code": "3037",
+          "name": "欣興",
+          "weight_pct": 2.35,
+          "shares": 334000
         },
         {
           "code": "3529",
           "name": "力旺",
-          "weight_pct": 2.24,
+          "weight_pct": 2.26,
           "shares": 49000
         },
         {
@@ -2155,12 +2173,6 @@
           "name": "緯穎",
           "weight_pct": 2.24,
           "shares": 118225
-        },
-        {
-          "code": "2357",
-          "name": "華碩",
-          "weight_pct": 2.22,
-          "shares": 238000
         }
       ],
       "rebound_leaders": [],

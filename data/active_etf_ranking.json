@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T18:01:21Z",
-  "latest_trading_date_roc": "1151224",
+  "generated_at_utc": "2026-12-29T15:54:13Z",
+  "latest_trading_date_roc": "1151228",
   "calendar_year": 2026,
   "total_active_etfs_found": 41,
   "ranked_count": 41,
@@ -10,9 +10,9 @@
       "stock_name": "主動元大AI新經濟",
       "baseline_date": "115/01/02",
       "baseline_close": 10.15,
-      "latest_close": 13.6,
-      "latest_volume": 6586707,
-      "ytd_return_pct": 33.99,
+      "latest_close": 13.56,
+      "latest_volume": 10954057,
+      "ytd_return_pct": 33.6,
       "return_period_label": "YTD"
     },
     {
@@ -20,9 +20,9 @@
       "stock_name": "主動統一全球創新",
       "baseline_date": "115/01/02",
       "baseline_close": 10.12,
-      "latest_close": 13.49,
-      "latest_volume": 7111725,
-      "ytd_return_pct": 33.3,
+      "latest_close": 13.44,
+      "latest_volume": 12974910,
+      "ytd_return_pct": 32.81,
       "return_period_label": "YTD"
     },
     {
@@ -30,9 +30,9 @@
       "stock_name": "主動野村台灣50",
       "baseline_date": "115/01/02",
       "baseline_close": 13.64,
-      "latest_close": 16.42,
-      "latest_volume": 5256803,
-      "ytd_return_pct": 20.38,
+      "latest_close": 16.34,
+      "latest_volume": 8727384,
+      "ytd_return_pct": 19.79,
       "return_period_label": "YTD"
     },
     {
@@ -40,9 +40,9 @@
       "stock_name": "主動統一台股增長",
       "baseline_date": "115/01/02",
       "baseline_close": 16.79,
-      "latest_close": 19.5,
-      "latest_volume": 152582951,
-      "ytd_return_pct": 16.14,
+      "latest_close": 19.37,
+      "latest_volume": 130339072,
+      "ytd_return_pct": 15.37,
       "return_period_label": "YTD"
     },
     {
@@ -50,9 +50,9 @@
       "stock_name": "主動台新龍頭成長",
       "baseline_date": "115/01/02",
       "baseline_close": 11.55,
-      "latest_close": 13.19,
-      "latest_volume": 216295,
-      "ytd_return_pct": 14.2,
+      "latest_close": 13.13,
+      "latest_volume": 73346,
+      "ytd_return_pct": 13.68,
       "return_period_label": "YTD"
     },
     {
@@ -60,9 +60,9 @@
       "stock_name": "主動中信台灣卓越",
       "baseline_date": "115/01/22",
       "baseline_close": 10.17,
-      "latest_close": 11.1,
-      "latest_volume": 1975645,
-      "ytd_return_pct": 9.14,
+      "latest_close": 11.05,
+      "latest_volume": 1748963,
+      "ytd_return_pct": 8.65,
       "return_period_label": "Since listing"
     },
     {
@@ -70,9 +70,9 @@
       "stock_name": "主動第一金台股優",
       "baseline_date": "115/01/07",
       "baseline_close": 10.06,
-      "latest_close": 10.94,
-      "latest_volume": 2252339,
-      "ytd_return_pct": 8.75,
+      "latest_close": 10.82,
+      "latest_volume": 1122291,
+      "ytd_return_pct": 7.55,
       "return_period_label": "Since listing"
     },
     {
@@ -80,19 +80,9 @@
       "stock_name": "主動群益科技創新",
       "baseline_date": "115/01/02",
       "baseline_close": 10.39,
-      "latest_close": 11.1,
-      "latest_volume": 37099165,
-      "ytd_return_pct": 6.83,
-      "return_period_label": "YTD"
-    },
-    {
-      "stock_id": "00989A",
-      "stock_name": "主動摩根美國科技",
-      "baseline_date": "115/01/02",
-      "baseline_close": 15.19,
-      "latest_close": 16.18,
-      "latest_volume": 1475063,
-      "ytd_return_pct": 6.52,
+      "latest_close": 11.02,
+      "latest_volume": 37188259,
+      "ytd_return_pct": 6.06,
       "return_period_label": "YTD"
     },
     {
@@ -100,9 +90,19 @@
       "stock_name": "主動野村臺灣優選",
       "baseline_date": "115/01/02",
       "baseline_close": 15.34,
-      "latest_close": 16.22,
-      "latest_volume": 3057978,
-      "ytd_return_pct": 5.74,
+      "latest_close": 16.17,
+      "latest_volume": 4561672,
+      "ytd_return_pct": 5.41,
+      "return_period_label": "YTD"
+    },
+    {
+      "stock_id": "00989A",
+      "stock_name": "主動摩根美國科技",
+      "baseline_date": "115/01/02",
+      "baseline_close": 15.19,
+      "latest_close": 16.01,
+      "latest_volume": 416874,
+      "ytd_return_pct": 5.4,
       "return_period_label": "YTD"
     }
   ]
